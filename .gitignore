@@ -1,0 +1,58 @@
+# Spec (internal, not for distribution)
+spec.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build / distribution
+dist/
+build/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Type checking
+.mypy_cache/
+
+# Linting
+.ruff_cache/
+
+# Hatch
+.hatch/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Eval data (may contain issue content / tokens)
+eval_issues.json
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+future-enhancement/
+
+.claude/
